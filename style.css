@@ -296,6 +296,7 @@
         bottom: 1rem;
         left: 50%;
         transform: translateX(-50%);
+        z-index: -999;
         color: var(--clr-white);
         font-size: var(--fs-100);
         text-align: center;
